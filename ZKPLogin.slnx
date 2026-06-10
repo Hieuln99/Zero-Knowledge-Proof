@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/ZKPLogin.API/ZKPLogin.API.csproj" />
+    <Project Path="src/ZKPLogin.Core/ZKPLogin.Core.csproj" />
+    <Project Path="src/ZKPLogin.Infrastructure/ZKPLogin.Infrastructure.csproj" />
+    <Project Path="src/ZKPLogin.Tests/ZKPLogin.Tests.csproj" />
+  </Folder>
+</Solution>

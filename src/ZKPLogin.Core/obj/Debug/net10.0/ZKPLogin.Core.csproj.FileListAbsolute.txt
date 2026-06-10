@@ -1,0 +1,11 @@
+D:\Source Code\NewProjectZKP\src\ZKPLogin.Core\bin\Debug\net10.0\ZKPLogin.Core.deps.json
+D:\Source Code\NewProjectZKP\src\ZKPLogin.Core\bin\Debug\net10.0\ZKPLogin.Core.dll
+D:\Source Code\NewProjectZKP\src\ZKPLogin.Core\bin\Debug\net10.0\ZKPLogin.Core.pdb
+D:\Source Code\NewProjectZKP\src\ZKPLogin.Core\obj\Debug\net10.0\ZKPLogin.Core.GeneratedMSBuildEditorConfig.editorconfig
+D:\Source Code\NewProjectZKP\src\ZKPLogin.Core\obj\Debug\net10.0\ZKPLogin.Core.AssemblyInfoInputs.cache
+D:\Source Code\NewProjectZKP\src\ZKPLogin.Core\obj\Debug\net10.0\ZKPLogin.Core.AssemblyInfo.cs
+D:\Source Code\NewProjectZKP\src\ZKPLogin.Core\obj\Debug\net10.0\ZKPLogin.Core.csproj.CoreCompileInputs.cache
+D:\Source Code\NewProjectZKP\src\ZKPLogin.Core\obj\Debug\net10.0\ZKPLogin.Core.dll
+D:\Source Code\NewProjectZKP\src\ZKPLogin.Core\obj\Debug\net10.0\refint\ZKPLogin.Core.dll
+D:\Source Code\NewProjectZKP\src\ZKPLogin.Core\obj\Debug\net10.0\ZKPLogin.Core.pdb
+D:\Source Code\NewProjectZKP\src\ZKPLogin.Core\obj\Debug\net10.0\ref\ZKPLogin.Core.dll
